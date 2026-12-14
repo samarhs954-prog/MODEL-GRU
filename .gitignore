@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/
+outputs/
+outputs_small/
+outputs_ui/
+*.csv
+.env
+kaggle.json
